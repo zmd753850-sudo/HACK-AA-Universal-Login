@@ -1,16 +1,20 @@
-buildscript {
-    repositories {
-        google()
-        mavenCentral()
+apply plugin: 'com.android.library'
+
+android {
+    namespace 'com.hackaa.login'
+    compileSdk 35
+
+    defaultConfig {
+        minSdk 23
     }
-    dependencies {
-        classpath 'com.android.tools.build:gradle:8.7.3'
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
     }
 }
 
-allprojects {
-    repositories {
-        google()
-        mavenCentral()
-    }
+repositories {
+    google()
+    mavenCentral()
 }
